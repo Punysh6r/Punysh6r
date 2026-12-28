@@ -4,7 +4,7 @@
 
 # I build software that keeps your data on your side.
 
-I'm **Manuel Martín González**. I make web apps that run in your browser without a backend, and data tools that show the reasons behind every score.
+I make web apps that run in your browser without a backend, and data tools that show the reasons behind every score.
 
 **[LinkedIn](https://www.linkedin.com/in/manuel-mart%C3%ADn-gonz%C3%A1lez-548532273/?locale=es)** &nbsp;/&nbsp; **[Try MailClean](https://spam-cleaner-gmail.vercel.app)** &nbsp;/&nbsp; **[All repositories](https://github.com/Punysh6r?tab=repositories)**
 
