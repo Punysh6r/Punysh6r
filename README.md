@@ -6,7 +6,7 @@
 
 I make web apps that run in your browser without a backend, and data tools that show the reasons behind every score.
 
-**[LinkedIn](https://www.linkedin.com/in/manuel-mart%C3%ADn-gonz%C3%A1lez-548532273/?locale=es)** &nbsp;/&nbsp; **[Try MailClean](https://spam-cleaner-gmail.vercel.app)** &nbsp;/&nbsp; **[All repositories](https://github.com/Punysh6r?tab=repositories)**
+**[Try MailClean](https://spam-cleaner-gmail.vercel.app)** &nbsp;/&nbsp; **[All repositories](https://github.com/Punysh6r?tab=repositories)**
 
 <br />
 
@@ -40,4 +40,4 @@ I make web apps that run in your browser without a backend, and data tools that 
 
 <img src="art/stack.svg" width="100%" alt="Python, TypeScript, JavaScript, Next.js, React, Tailwind CSS, GSAP, Streamlit, scikit-learn, Tesseract.js, pytest, Vitest, GitHub Actions" />
 
-Working on a web or data project that respects people's privacy? **[Message me on LinkedIn](https://www.linkedin.com/in/manuel-mart%C3%ADn-gonz%C3%A1lez-548532273/?locale=es)**.
+Working on a web or data project that respects people's privacy? **[Open an issue and tell me about it](https://github.com/Punysh6r/Punysh6r/issues/new)**.
